@@ -22,3 +22,6 @@
 - [미래 시나리오](future-scenarios.md)
 
 - [반부패 제도와 운영](integrity-governance.md) — OECD 기준 충족률 비교 및 문헌 검토.
+
+- [문화·여가와 사회적 관계](leisure-social-life.md)
+- [과학기술 연구개발](science-research-investment.md)

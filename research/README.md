@@ -11,3 +11,5 @@
 [역사·정치·사회 논쟁 아카이브](controversies/README.md) — 사건 연표와 사회적 반응 연구.
 
 [학술연구 비교](literature/README.md) · [전 분야 연구 공백](coverage-gaps.md)
+
+[자연지리와 기후](nature/geography-climate.md) · [출처 후속검토 대기열](../evidence/review-queue.md)
