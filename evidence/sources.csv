@@ -2,3 +2,6 @@ source_id,title,url,type,status,notes
 S001,OECD Trust Survey 2026 Korea,https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_c88c8869-en/korea_16f14cae-en.html,P,candidate,Verify sample dates and item definitions
 S002,OECD Regulatory Policy Outlook 2025 Korea,https://www.oecd.org/en/publications/oecd-regulatory-policy-outlook-2025_56b60e39-en/full-report/korea_1a947798.html,P,candidate,Verify parliamentary and executive distinctions
 S003,Transparency International South Korea,https://www.transparency.org/en/countries/south-korea,P,candidate,Perception index not incidence
+S004,OECD Economic Surveys Korea 2026 education,https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2026_6b87f585-en/full-report/smarting-up-education-and-life-long-learning_707e5ccd.html,P,candidate,Original sections reviewed 2026-11-28; human review pending
+S005,2028 대입 개편 확정안,https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=97551&lev=0&m=020402&opType=N,P,candidate,Official release listing checked; attachment not reviewed
+S006,2028학년도 대학입학전형시행계획,https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=106040&lev=0,P,candidate,Official summary checked; underlying university plans not reviewed
