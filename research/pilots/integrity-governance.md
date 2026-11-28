@@ -29,3 +29,6 @@ S040 이민창(2025) 초록은 규제개혁 운영의 독립성 및 실험 후 �
 공식 부패영향평가 연도별 실적, 권고별 반영 여부와 후속 효과, 청렴 지표별 원자료, 실제 사건의 보호·구제 결과를 분리해 수집한다. 법률 제정만으로 성공을 판정하지 않는다. OECD의 제도 평가와 국민 신뢰 설문(S001), 실제 사건 발생 통계를 동일 개념으로 처리하지 않는다.
 
 Attribution: OECD (2026), Anti-Corruption and Integrity Outlook 2026: Harnessing the Integrity Advantage, OECD Publishing, Paris, https://doi.org/10.1787/16708b78-en. This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries.
+
+## 국내 자료 대조 (2026-11-28)
+S043에 따르면 2025년 각 부처 제·개정 법령안 1,357개 평가, 122개 법령에 247건 개선권고가 통보됐다. 권고 대상 비중은 122/1357 약 9.0%이나 평가 모집단 내 권고 비중이며 부패 발생률이 아니다. 권고 이행·후속 효과를 별도 추적해야 한다. S044의 2026-09-01 하반기 추진과제와 S045의 2026 업무계획이 공개되어 있으므로 OECD의 3월 기준 종합전략 평가를 현재 반부패 활동 부재로 해석하지 않는다. OECD 기준을 충족하는 새로운 범정부 종합전략 채택 여부는 아직 확정하지 못했다. 첨부 전문 미검토.
