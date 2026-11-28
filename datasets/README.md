@@ -1,3 +1,6 @@
 # Dataset protocol
 
 The initial CSV is a header-only template, not collected evidence. Unit of analysis: one documented institutional event or correction episode (define in a study protocol). Keep case IDs stable; multiple sources can support a case. Separate observation date from publication date. Do not store private identifying details. Missing data must be explicit. Rates require a defined denominator. Use UTF-8 CSV; maintain a data dictionary and provenance. Before release, check duplicate events, links, legal status, contradictions, privacy and reproducibility.
+
+## 시범 등록 사례 (2026-11-28)
+C001은 항소심 판결이 다루는 보호의무 위반 사건, C002는 합동감독 교정 에피소드다. 서로 다른 단위이므로 사건 수나 부패율로 합산하지 않는다. 날짜는 원문 정밀도에 맞춰 YYYY-MM 또는 YYYY-MM-DD로 기록하며 모르는 날짜는 공란(미확인)이다. confirmed는 출처에서 해당 기록의 존재를 확인했다는 뜻이지 독립적 사실 검증이나 확정 유죄가 아니다. 출처별 수치는 evidence/observations.csv를 참조한다. 두 기록 모두 인간 검토 전 시범 코딩이다.
