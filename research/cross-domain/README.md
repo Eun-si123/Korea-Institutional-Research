@@ -5,3 +5,5 @@
 [규제 실험과 법령 개선](regulatory-correction.md) — IA-001 탐색 분석.
 
 [규제 사후검토 교정 사례](regulatory-review-episodes.md) — 탐색적 사례, 효과 미검증.
+
+[LOOP-001 반복 문제와 피드백 구조](feedback-loops.md) — 5개 탐색 가설, 반증 및 개선 지점.
