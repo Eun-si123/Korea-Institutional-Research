@@ -13,3 +13,5 @@
 - [LR-004 지역 이동과 기회 격차](regional-mobility.md) — 7개 공식 연구 요약 비교.
 
 - [LR-005 행정 대응성과 신뢰](administrative-responsiveness.md) — 3개 학술논문 및 기존 OECD 자료 비교.
+
+- [LR-006 성과평가와 예산 배분](performance-budgeting.md) — 5개 논문 비교.

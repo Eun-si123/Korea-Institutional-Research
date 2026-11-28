@@ -25,3 +25,5 @@ S088의 2025 DGI는 한국 0.95, OECD 평균 0.70이다. OURdata는 한국 0.95,
 L03 후속: [지역 집중 피드백의 연결별 근거 점검](regional-loop-evidence.md). 순환 전체는 미검증이다.
 
 L01/L02 후속: [행정의 자기교정과 시민 경험](administrative-feedback-evidence.md). 전체 순환은 미검증이다.
+
+L05 후속: [성과평가·예산 피드백](performance-feedback-evidence.md). 폐지 판정 전체 3건의 정부안 단계 기술 분석 수행; 순환 전체 미검증.
