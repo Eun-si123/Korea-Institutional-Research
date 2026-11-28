@@ -1,0 +1,13 @@
+# 연구 로드맵
+
+M0 — 목적·방법·증거 규칙·데이터 스키마 확정. Exit: protocol reviewed, pilot coding audited.
+M1 — 분야별 문헌 지도 및 공식 자료 수집. Exit: source register with coverage and missingness; balanced pilot cases.
+M2 — 역사적 형성과 제도 목적, 법령 및 운영 구조 분석. Exit: dated timelines and competing explanations.
+M3 — 분야 간 공통 원인 가설 검증. Exit: comparison of failed and successful correction cases; sensitivity checks.
+M4 — 국제 비교. Exit: comparable definitions, institutional context, selection criteria, limits.
+M5 — 제도 대안 설계. Exit: alternatives including status quo, benefits, risks, costs and rights.
+M6 — 실현 가능성 및 부작용 검증. Exit: independent review and robust counterarguments.
+M7 — 논문·보고서·데이터·웹사이트 공개. Exit: reproducible analysis, ethics/license checks, human approval; distinguish preprints from peer review.
+M8 — 지속 업데이트, 공개 정정 및 후속 평가.
+
+Initial status: M0 started, not complete. No stage is considered finished merely because a document exists.
