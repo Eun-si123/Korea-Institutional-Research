@@ -11,3 +11,5 @@
 - [LR-003 중소기업 지원과 성장 유인](sme-support-incentives.md) — 경쟁 효과 비교.
 
 - [LR-004 지역 이동과 기회 격차](regional-mobility.md) — 7개 공식 연구 요약 비교.
+
+- [LR-005 행정 대응성과 신뢰](administrative-responsiveness.md) — 3개 학술논문 및 기존 OECD 자료 비교.
