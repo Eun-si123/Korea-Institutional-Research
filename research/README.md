@@ -9,3 +9,5 @@
 심층 연구: [역사적 형성 과정](history/README.md) · [비교 연구 프로토콜](protocols/README.md) · [국제 비교 계획](../international/developmental-state-comparison.md).
 
 [역사·정치·사회 논쟁 아카이브](controversies/README.md) — 사건 연표와 사회적 반응 연구.
+
+[학술연구 비교](literature/README.md) · [전 분야 연구 공백](coverage-gaps.md)

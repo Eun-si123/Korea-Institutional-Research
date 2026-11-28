@@ -1,0 +1,7 @@
+# 분야 간 학술연구 비교
+
+- [LR-001 사교육 효과와 지속 요인](private-tutoring.md) — 탐색적 연구 비교.
+- [역사적 교육문화](../history/education-long-run.md)
+- [한국 경제사 연구 관점](../history/economic-history-perspectives.md)
+
+전체 논문 수집이나 체계적 문헌고찰 완료를 의미하지 않는다. 문헌마다 검토 범위와 분석 방법, 결과의 측정 대상, 한계를 기록한다.
