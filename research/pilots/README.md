@@ -6,3 +6,9 @@
 - FIN/INF: 공공시설 투자·운영·수요와 사후평가. 감사 지적 사례 및 성공 사례 모두 수집.
 
 각 파일럿은 범위, 모집단/대상, 비교 기준, 반증, 출처, 제한사항을 명시한다. EDU 및 LAW의 예비 문헌 검토 시작: [교육·AI](education-ai.md), [입법 영향분석](legislative-impact.md). 추가: [고립 사업장](isolated-workplaces.md), [공공투자](public-investment.md). 공공투자 감사 원보고서는 미확보. 모든 파일럿은 인간·독립 검토 전 예비 연구다.
+
+## 2026-11-28 추가 파일럿
+- [인구·노동·주거·지역 경제](demography-work-housing.md)
+- [장기 사회변화와 삶의 질](historical-wellbeing.md)
+- [공공 신뢰와 AI 정부](public-trust.md)
+- [분야 간 연결 모형](../cross-domain/README.md)

@@ -13,3 +13,5 @@ M8 — 지속 업데이트, 공개 정정 및 후속 평가.
 Initial status: M0 started, not complete. No stage is considered finished merely because a document exists.
 
 Scope expansion: 2026-11-28, see research/SCOPE.md. M0 protocol exists; domain coverage remains unstarted.
+
+2026-11-28: M1 예비 자료 검토 확장, 19개 중 13개 분야 착수. M2/M3의 연결 가설 초안은 있으나 검증 완료 아님.

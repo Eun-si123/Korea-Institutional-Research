@@ -1,5 +1,5 @@
 source_id,title,url,type,status,notes
-S001,OECD Trust Survey 2026 Korea,https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_c88c8869-en/korea_16f14cae-en.html,P,candidate,Verify sample dates and item definitions
+S001,OECD Trust Survey 2026 Korea,https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_c88c8869-en/korea_16f14cae-en.html,P,reviewed,2026-06-29; 2026-11-28 한국 국가보고서 본문 직접 확인; 2025년 9~11월 성인 조사; 상세 방법 미검토
 S002,OECD Regulatory Policy Outlook 2025 Korea,https://www.oecd.org/en/publications/oecd-regulatory-policy-outlook-2025_56b60e39-en/full-report/korea_1a947798.html,P,reviewed,2026-11-28 Overview 및 iREG 직접 확인; 보고서 이후 국내 변경 미검토
 S003,Transparency International South Korea,https://www.transparency.org/en/countries/south-korea,P,candidate,Perception index not incidence
 S004,OECD Economic Surveys Korea 2026 education,https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2026_6b87f585-en/full-report/smarting-up-education-and-life-long-learning_707e5ccd.html,P,reviewed,2026-11-28 Table 3.2 및 본문 직접 확인; 인간 검토 대기
@@ -12,3 +12,11 @@ S010,지자체 재정투자 감사 결과 보도,https://www.newsis.com/view/NIS
 S011,지방재정법 제37조 투자심사,https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031351159,P,reviewed,"2026-11-28 국가법령정보센터 조문 본문 확인; 시행 2026-10-20, 법률 제22083호; 사건 당시 법령 및 세부 예외는 별도 확인"
 S012,지방재정법 제37조의2 타당성조사,https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031351027,P,reviewed,"2026-11-28 국가법령정보센터 조문 본문 확인; 시행 2026-10-20, 법률 제22083호; 사건 당시 법령 및 세부 예외는 별도 확인"
 S013,2028 대학입시제도 개편안 발표,https://www.korea.kr/briefing/policyBriefingView.do?newsId=156607888,P,reviewed,2023-12-27; 2026-11-28 브리핑 본문 확인; 정책 목표와 성과 구분
+S014,OECD Economic Surveys: Korea 2026,https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2026_6b87f585-en.html,P,reviewed,2026-07-02; 2026-11-28 초록·요약 직접 확인; 원자료 미검토
+S015,청년 인구이동에 따른 소득변화 분석,https://mods.go.kr/board.es?mid=a10301010000&bid=0067&act=view&list_no=439524,P,reviewed,2025-12-03; 2026-11-28 보도자료 본문 확인; 첨부 미검토
+S016,2025년 출생 통계,https://mods.go.kr/board.es?mid=a10301010000&bid=204&act=view&list_no=446625,P,reviewed,2026-08-26; 2026-11-28 확정 통계 요약 확인; 첨부 미검토
+S017,2026년 8월 경제활동인구조사 근로형태별 부가조사,https://mods.go.kr/board.es?mid=a10301010000&bid=210&act=view&list_no=447508,P,reviewed,2026-10-21; 2026-11-28 요약 본문 확인; 첨부 미검토; 공공누리 2유형 원문 재배포 금지
+S018,"Exploring Korea’s Fertility, Work, and Family Policy Trends",https://www.oecd.org/en/publications/exploring-korea-s-fertility-work-and-family-policy-trends_1155864e-en.html,P,reviewed,2026-11-04; 2026-11-28 초록·요약 직접 확인
+S019,2025년 출생·사망통계(잠정),https://mods.go.kr/board.es?mid=a10301020100&bid=204&act=view&list_no=443686,P,reviewed,2026-02-25; 2026-11-28 본문 확인; 출생 수치는 S016으로 갱신됨
+S020,"광복 80년, 통계로 본 한국 사회의 변화상",https://mods.go.kr/board.es?mid=a10301010000&bid=246&act=view&list_no=438233,P,reviewed,2025-08-27; 2026-11-28 보도자료 본문 확인; 역사통계 첨부 미검토
+S021,Inclusive and Sustainable Well-being in Korea,https://www.oecd.org/en/publications/inclusive-and-sustainable-well-being-in-korea_a8940343-en.html,P,reviewed,2026-04-21; 2026-11-28 초록·요약 직접 확인
