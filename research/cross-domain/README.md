@@ -15,3 +15,5 @@
 [L05 성과평가·예산 피드백 근거](performance-feedback-evidence.md).
 
 [LOOP-002 분야 횡단 연결 지도](integrated-feedback-map.md) — 구조화된 탐색 가설 및 검증 대기열.
+
+[권고 이후 실행 추적 시범](correction-followup-pilot.md) — 탐색 사례 C003/C004.
