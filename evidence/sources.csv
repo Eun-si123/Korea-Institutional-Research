@@ -52,3 +52,16 @@ S050,"New Zealand Ministry for Regulation, Annual report 2025/2026",https://www.
 S051,"New Zealand Ministry for Regulation, Residential and small to medium scale solar review",https://www.regulation.govt.nz/regulatory-reviews/residential-and-small-to-medium-scale-solar-review/,P,reviewed,2026-11-28 공식 요약 확인; 2026-08-10 내각 결정; 비용편익 추정의 전문 미검토
 S052,"행정규제기본법 (법률 제21643호, 시행 2026-11-13)",https://www.law.go.kr/LSW/lsInfoP.do?lsId=001360&urlMode=lsInfoP,P,reviewed,"2026-11-28 미니PC Playwright로 시행일 및 제1조, 제8조의2, 제10조, 제19조~제19조의3 본문 확인; 제8조 별도 조문 대조; 시행령 및 실제 이행 미검토"
 S053,"행정규제기본법 제8조 (법률 제21643호, 시행 2026-11-13)",https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032109789,P,reviewed,"2026-11-28 조문 본문 확인; S052와 동일 법률, 독립 증거 아님"
+S054,헌법재판소 2024헌나8 대통령(윤석열) 탄핵 선고요지,https://ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=4243345&cbIdx=1195,P,reviewed,2025-04-04; 선고요지 본문 및 종국결과 확인 2026-11-28; 형사사건 별개
+S055,헌법재판소 2004헌나1 대통령(노무현) 탄핵,https://ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=1001433&cbIdx=1195,P,reviewed,2004-05-14; 결정 요약 및 법위반 관련 부분 확인 2026-11-28
+S056,헌법재판소 2016헌나1 대통령(박근혜) 탄핵 선고요지,https://www.ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=1002461&cbIdx=1195,P,reviewed,2017-03-10; 선고요지 및 주문 확인 2026-11-28
+S057,한국행정연구원 사회통합실태조사: 사회 갈등 인식,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0259&period=N&stts_cd=F025901,P,reviewed,2023~2025 통계표 및 응답 정의 확인 2026-11-28; 조사 상세 설계 미검토
+S058,한국갤럽 데일리 오피니언 제618호,https://www.gallup.co.kr/dir/GallupKoreaDaily/GallupKoreaDailyOpinion_618%2820250404%29.pdf,P,reviewed,"2025-04-04; PDF 1·15쪽 화면 대조 2026-11-28; 전국 만18세 이상 1001명 CATI, 4월1~3일"
+S059,탄핵 1년 서울 도심 집회 보도,https://www.yna.co.kr/view/AKR20260404040400004,S,reviewed,2026-04-04; 양측 집회 관련 기사 본문 확인 2026-11-28; 집회 규모 추산은 기록하지 않음
+S060,오인과 과장 사이: 한국 유권자의 정서적 양극화에 대한 종단 분석(2000년~2022년),https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003068825,R,reviewed,2024; DOI 10.18854/kpsr.2024.58.1.001; KCI 초록 확인 2026-11-28; 전문 미검토
+S061,김성연(2024) 한국 유권자들의 정서적 양극화와 투표 선택,https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003060201,R,reviewed,"한국정치연구 33(1),73~96; DOI 10.35656/JKP.33.1.3; 초록 및 서지 확인; 전문 미검토"
+S062,민주화운동기념사업회 한국민주화운동사 아카이브 개요,https://archives.kdemo.or.kr/display/about.html,P,reviewed,개요와 소장 자료 분류 확인 2026-11-28; 역사 해석은 기관 서술이며 개별 사료 미검토
+S063,국사편찬위원회 우리역사넷 4·19혁명,https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i500700,P,candidate,역사 서술 검색 결과 확인; 전체 본문 및 인용 사료 검토 필요
+S064,국사편찬위원회 우리역사넷 5·18 광주 민주화운동,https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_50&levelId=kc_i501000,P,candidate,검색 결과 확인; 상세 원문 및 사료 검토 필요
+S065,한국학중앙연구원 한국민족문화대백과사전 6월항쟁,https://encykorea.aks.ac.kr/Article/E0068343,R,candidate,검색 결과 확인; 전체 본문 및 참고 문헌 검토 필요
+S066,윤석열 파면 보름 뒤 찬반 집회 보도,https://www.yna.co.kr/view/AKR20250419029651004,S,candidate,2025-04-19; 기사 검색 결과 확인; 원문 본문 추가 검토 필요

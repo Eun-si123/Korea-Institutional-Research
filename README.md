@@ -25,3 +25,5 @@ M0 초기 설계. 일부 출처의 공개 본문을 검토하고 13개 예비 �
 Initial protocol only; no completed empirical study or peer-reviewed publication.
 
 연구 독립성과 비당파성, 개인정보 보호, 검증 가능성, 반대 증거 및 공개 정정을 우선한다.
+
+[한국 역사 및 정치·사회 논쟁 연구](research/controversies/README.md) — 연표, 사건, 공식 판단, 여론 및 경쟁 해석.
