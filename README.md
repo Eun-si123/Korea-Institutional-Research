@@ -21,7 +21,7 @@ Investigate whether institutions achieve their intended public purposes and adap
 - [기여 및 정정 / Contributions](CONTRIBUTING.md)
 
 ## 현재 상태 / Status
-M0 초기 설계. 일부 출처의 공개 본문을 검토하고 7개 예비 연구를 시작했다. [관찰 등록부](evidence/observations.csv)는 출처별 확인 사실과 한계를 기록하며 독립적 인간 검토가 필요하다. 아직 실증 분석 결과나 동료심사 논문은 없다.
+M0 초기 설계. 일부 출처의 공개 본문을 검토하고 13개 예비 연구를 시작했다. [관찰 등록부](evidence/observations.csv)는 출처별 확인 사실과 한계를 기록하며 독립적 인간 검토가 필요하다. 아직 실증 분석 결과나 동료심사 논문은 없다.
 Initial protocol only; no completed empirical study or peer-reviewed publication.
 
 연구 독립성과 비당파성, 개인정보 보호, 검증 가능성, 반대 증거 및 공개 정정을 우선한다.

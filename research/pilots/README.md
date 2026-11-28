@@ -12,3 +12,11 @@
 - [장기 사회변화와 삶의 질](historical-wellbeing.md)
 - [공공 신뢰와 AI 정부](public-trust.md)
 - [분야 간 연결 모형](../cross-domain/README.md)
+
+## 추가 6개 분야 (2026-11-28)
+- [환경·에너지](environment-energy.md)
+- [농림어업](agriculture-fisheries.md)
+- [교통·인프라 안전](infrastructure-safety.md)
+- [언론·문화](media-culture.md)
+- [국제개발협력](international-cooperation.md)
+- [미래 시나리오](future-scenarios.md)

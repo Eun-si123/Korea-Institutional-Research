@@ -15,3 +15,5 @@ Initial status: M0 started, not complete. No stage is considered finished merely
 Scope expansion: 2026-11-28, see research/SCOPE.md. M0 protocol exists; domain coverage remains unstarted.
 
 2026-11-28: M1 예비 자료 검토 확장, 19개 중 13개 분야 착수. M2/M3의 연결 가설 초안은 있으나 검증 완료 아님.
+
+2026-11-28: 19개 분야 모두 예비 연구 착수. 분야 내부의 범위 공백과 원자료 검증이 남아 M1 완료 아님.
