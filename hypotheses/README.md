@@ -7,3 +7,5 @@ H4: High-stakes education assessments may insufficiently measure AI-era competen
 H5: Visibility of short-term achievements may distort public spending choices. Alternative: nonfinancial cultural and public value justifies investments.
 H6: Public participation channels with explicit feedback and follow-up may improve responsiveness. Alternative: capacity, representativeness and competing needs constrain response.
 For each: define measures, sample, alternative explanations and falsification conditions before testing. No hypothesis is confirmed.
+
+H7: Earlier institutional arrangements may persist through layering and create adaptation costs as circumstances change. Alternative: preserving useful functions can improve outcomes, and new external shocks or political choices explain changes. See [IA-001](../research/protocols/institutional-adaptability.md).
