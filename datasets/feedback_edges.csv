@@ -1,0 +1,16 @@
+edge_id,loop_ids,from_variable,to_variable,direction_hypothesis,evidence_status,source_ids,alternative_explanation,next_test
+E001,L01;L05,단기 평가 요구,보고·절차 부담,increase,reported_relationship,S111;S114,필요한 기록은 오류 방지와 책임성에 기여,동일 업무의 평가 시간과 실제 결과 비교
+E002,L01;L05,보고·절차 부담,실제 문제 해결 지연,increase,untested,,업무 복잡성 및 인력 부족이 공통 원인,업무량 및 사건 난이도 통제한 처리시간 비교
+E003,L01;L02,행정 대응성 인식,정부 신뢰,increase,reported_relationship,S107;S001,정치 선호·역인과·기대 차이,동일 응답자의 시차 및 실제 구제 결과 연구
+E004,L02;L01,정부 불신,참여 포기,increase,untested,,불신이 오히려 신고·감독을 촉진할 수 있음,대표 표본에서 신뢰와 참여의 시간 관계
+E005,L04;L05,지원 자격 경계,성장 회피,increase,reported_relationship,S089;S124,산업 특성·경기·자금 제약,현행 정책 기준 주변 기업의 성장 분포·조작 여부
+E006,L04;L03,기업 생산성 격차,규모별 임금 격차,increase,reported_relationship,S121;S122,숙련 구성·업종·원하청·임금 교섭·성과공유,근로자 기업 연계 패널 및 구성 분해
+E007,L03;L04,양질의 일자리 지역 격차,청년 지역 간 이동,increase,reported_relationship,S094;S095,교육·주거·거리·선호,지역 노동시장과 이동의 시차·선택 편향 검토
+E008,L03,청년 순유출,지역 청년 인구 감소,increase,accounting_relation,S093,출생·사망·다른 연령 이동이 전체 변화에 영향,권역별 동일 정의의 인구 회계 재현
+E009,L03;L04,지역 노동인구 감소,지역 기업 성장 제약,increase,untested,,자동화·원격근무·자본투입·집적 이익,사업체 진입·성장·폐업 및 숙련 수급 패널
+E010,L03;L04,일자리 경쟁,입시·사교육 경쟁,increase,interpretation,S014;S073,가족문화·교육 자체의 가치·선호,채용 제도 변화와 교육 투자 비교
+E011,L03,주거비 부담,가족 형성 의향,decrease,reported_relationship,S033,설문 의향과 실제 행동 차이·처치 설계,전문 확인 후 실제 혼인·출생 자료와 비교
+E012,L01;L05,평가 결과,다음해 예산 반영,context_dependent,mixed,S112;S113;S119,법정 의무·정책 우선순위·평가 기준 및 사업 단위 차이,평가-요구-정부안-확정-집행의 동일 사업 연결
+E013,L04;L05,중소기업 지원,단기 생존 및 매출,increase,reported_relationship,S090;S124,수혜자 선택과 경기·지원 유형 차이,지원별 대조군 및 생존·매출·생산성 동시 측정
+E014,L04;L05,중소기업 지원,장기 생산성 개선,context_dependent,mixed,S089;S124,혁신 지원의 효과와 금융 제약 완화 가능성,지원 종류별 장기 효과와 비용·분배 평가
+E015,L02;L05,시민 불신,단기 실적 위주 정책,increase,untested,,정치적 경쟁이 장기 개혁을 촉진할 수도 있음,정책 결정 문서 및 평가기간 변화 비교
