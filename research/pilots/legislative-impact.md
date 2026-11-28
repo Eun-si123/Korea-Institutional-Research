@@ -12,3 +12,5 @@ S002 OECD Regulatory Policy Outlook 2025 한국 장의 Overview 및 iREG 설명�
 
 ## 다음 작업
 현행 국내 법령과 국회 규칙 확인, 2024~2026년 발의 법안 모집단 정의, 유형별 표본 설계, 개정 이력과 사후 성과의 비교. 현재 2025년 보고서 이후 변경 여부는 검증하지 않았다.
+
+추가 문헌: S040~S042의 초록을 검토했다. [반부패와 규제 거버넌스](integrity-governance.md) 및 [규제 교정 탐색 분석](../cross-domain/regulatory-correction.md) 참고. 입법영향분석의 2026년 현행 법령과 시행 현황은 별도 검증 필요.

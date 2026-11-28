@@ -1,3 +1,5 @@
 # 분야 간 연구
 
 [인구·노동·교육·주거 연결 모형](population-labour-education.md): 문헌 기반 가설 지도. 인과 효과는 아직 검증하지 않음.
+
+[규제 실험과 법령 개선](regulatory-correction.md) — IA-001 탐색 분석.
