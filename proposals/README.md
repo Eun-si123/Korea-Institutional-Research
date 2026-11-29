@@ -14,3 +14,5 @@ Evaluate alternatives including no change, benefits, costs, rights and unintende
 [OPT-006 기업 성장과 양질의 일자리](sme-growth-incentives.md).
 
 [OPT-007 사고 예방부터 회복까지](safety-continuum.md).
+
+[OPT-008 피해 회복과 사법적 자기교정](justice-recovery.md).
