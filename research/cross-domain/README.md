@@ -25,3 +25,5 @@
 [LAB-HLT-INF-001 산업재해와 응급의료](workplace-emergency-safety.md) — 사고 예방, 이송, 치료, 결과와 자료 품질.
 
 [LAW-RGT-001 피해자 지원과 사법적 자기교정](victim-protection-justice.md).
+
+[LAW-002 입법의 자기교정](legislative-correction.md) — 현행 검토 절차 및 법률 폐지 사례.
