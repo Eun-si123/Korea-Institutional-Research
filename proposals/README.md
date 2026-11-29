@@ -18,3 +18,5 @@ Evaluate alternatives including no change, benefits, costs, rights and unintende
 [OPT-008 피해 회복과 사법적 자기교정](justice-recovery.md).
 
 [OPT-009 교육 평가와 채용의 실제 역량 중심 개선](education-employment.md).
+
+[OPT-010 주거 안정과 가족 형성의 선택권](housing-family-opportunity.md).

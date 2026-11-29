@@ -29,3 +29,5 @@
 [LAW-002 입법의 자기교정](legislative-correction.md) — 현행 검토 절차 및 법률 폐지 사례.
 
 [EDU-LAB-ECO-002 교육·채용·노동시장 유인](education-employment-loop.md).
+
+[HOU-POP-ECO-002 주거·자산 격차와 가족 형성](housing-wealth-family.md).

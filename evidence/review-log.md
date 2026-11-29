@@ -32,3 +32,6 @@ S-PR1-001 HTML 통계표 30개 기존 값 재대조 일치. S-PR1-005 유형별 
 
 ## 2026-11-29 / RV-009
 국가데이터처 HTML 및 동일 조사 부처 브리핑, BOK 이슈노트 요약, KCI 초록 3편, PNAS 논문 본문 실험설계·주요 결과 확인. Scientific Reports DOI 리디렉션 및 PMC CAPTCHA로 PubMed 초록에 한정. PNAS 정정 직접 본문 CAPTCHA. 원자료 재현 및 독립 심사 미완료.
+
+## 2026-11-30 / RV-010
+가계금융복지조사 브리핑·가계신용 HTML·청년 조사 잠정 공식 본문, 한국은행 요약 및 KCI 초록 3편 확인. 노동연구원 보고서 PDF 다운로드 content-type 오류 후 Playwright 도서관 공개 책 소개의 결과와 한계 확인. 국토부 원 페이지 ERR_ABORTED 및 정책브리핑 첨부 content-type 오류로 주거실태조사 신규 수치 미채택. 원자료 재현·독립 심사 아님.
