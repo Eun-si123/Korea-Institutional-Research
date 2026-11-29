@@ -17,3 +17,5 @@
 - [LR-006 성과평가와 예산 배분](performance-budgeting.md) — 5개 논문 비교.
 
 - [LR-007 게임 셧다운제의 효과](shutdown-policy.md) — 4개 논문 비교 및 자료 중복 명시.
+
+- [LR-008 AI 학습 지원과 독립 수행능력](ai-learning-design.md).
