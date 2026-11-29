@@ -19,3 +19,5 @@
 [권고 이후 실행 추적 시범](correction-followup-pilot.md) — 탐색 사례 C003/C004.
 
 [COHORT-001 2024년 9월 공개 권고 연속 조사](recommendation-cohort-2024-09.md).
+
+[AGR-LAB-002 농작업 안전대책 후속 검증](agricultural-safety-followup.md) — 통계 재계산 및 기술 시범 추적.

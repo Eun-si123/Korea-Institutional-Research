@@ -147,3 +147,7 @@ S-PR1-001,농촌진흥청 국립농업과학원 농업안전보건 중앙DB센�
 S-PR1-002,농림축산식품부 농림분야 안전관리 종합대책 발표,https://www.mafra.go.kr/home/5109/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaG9tZSUyRjc5MiUyRjU3ODA4OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D,P,reviewed,2026-06-05; 2026-11-29 공식 본문 서두 및 농기계 안전 부분 확인; 계획과 이행 구분; S-PR1-001과 동일 보험 원자료 가능
 S-PR1-003,증평군 지방공무원 복무 조례 제1211호,https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2036889,P,reviewed,2025-05-09 시행; 2026-11-29 국가법령정보센터 Playwright 본문과 제11조 제10항 확인; 개별 지급 및 전국 적용 미확인
 S-PR1-004,증평군 지방공무원 복무 조례 일부개정조례안 제1895호,https://council.jp.go.kr/CLRecords/Files/FileAppendix/a6/A004506.pdf,P,reviewed,2025-04-04 제출; 2026-11-29 PDF 텍스트 주요내용 및 붙임1의 예규 제305호 설명 확인; 화면 대조 시간초과; 의결·공포는 별도 조례 S-PR1-003 확인
+S-PR1-005,국립농업과학원 농업안전보건 중앙DB센터: 2024년 재해유형별 농작업 사망재해,https://farmer.rda.go.kr/newfds/menu3/related_6_1_004.do,P,reviewed,2026-11-29 HTML 통계표 14개 재해유형과 총계 및 정의 확인; S-PR1-001과 동일 보험 원자료; 독립 검증 아님
+S-PR1-006,정책브리핑 농기계 사고 119에 자동신고…농림분야 안전관리 종합대책 추진,https://www.korea.kr/news/policyNewsView.do?newsId=148965974,P,reviewed,"2026-11-29 공식 본문 목표와 전략 확인; S-PR1-002 동일 대책 설명, 독립 평가 아님"
+S-PR1-007,농촌진흥청 농업기계 사고 상황 119로 직접 전달 신속한 구조 대응체계 구축,https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&dataNo=100000813058&mode=updateCnt&prgId=day_farmprmninfoEntry,P,reviewed,2026-09-17 작성; 2026-11-29 공식 본문에서 개발·시연·보급 및 시범계획 확인; 첨부 미검토
+S-PR1-008,소방청 농기계 사고 시 119 자동 신고,https://www.korea.kr/news/policyNewsView.do?newsId=148973622,P,reviewed,"2026-10-16; 2026-11-29 카드뉴스의 공개 설명 텍스트 확인; 사업 주체 자체 보고, 실제 신고·구조 결과 미검토"
