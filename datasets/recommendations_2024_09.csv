@@ -1,0 +1,4 @@
+decision_id,post_id,posted_at,decided_at,subject,target,recommendation_source,followup_sources,rule_evidence,execution_evidence,outcome_evidence,limitations
+2024-483,77815,2024-09-05,2024-08-26,육아시간 사용 공무원 초과근무 개선,인사혁신처;행정안전부,S134;S135,S136;S137;S-PR1-003;S-PR1-004,national_and_local_rule_confirmed,unknown,unknown,국가 예규 및 증평군 시행 조례 확인; 전국 지방 적용·세부 조건·개별 지급 미확인; 권고 원문 화면 재대조 대기
+2024-499,78713,2024-09-24,2024-09-09,기타공직유관단체 공정채용,기타공직유관단체 398개소,S133,S138,unknown,related_inspection_only,unknown,2025년 조사는 2024년 채용 대상 전체 유형의 조사; 권고 대상별 규정화·이행 증거 아님
+2024-482,78939,2024-09-27,2024-08-26,입장권 부정거래 근절,문화체육관광부,S126,S127;S128,official_announcement,referral_announced,unknown,C003 중복 등록 금지; 조문 직접 확인·수사 결과·피해 변화 미확인
