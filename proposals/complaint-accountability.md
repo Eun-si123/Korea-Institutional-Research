@@ -20,3 +20,5 @@ AI는 공개 기록 분류와 근거 연결의 보조 수단으로만 활용한�
 이번에 S101·S102의 집계와 S105의 현행 법률을 확인했다. 개별 권고의 이행 증거·후속 결과·원시 분모가 아직 없으므로 실제 정책 효과를 추정하지 않았다.
 
 2026-11-29: [권고 후속 추적 시범](../research/cross-domain/correction-followup-pilot.md) 두 건 등록. 연속 코호트의 전수·실제 결과 미확보.
+
+2026-11-29: [COHORT-001](../research/cross-domain/recommendation-cohort-2024-09.md) 연속 공개 목록 3건 추적. 세부 과제 이행 및 결과 미확인.
