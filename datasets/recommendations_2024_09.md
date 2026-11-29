@@ -5,3 +5,5 @@
 상태는 서로 독립적이다. national_rule_confirmed는 대상 중 국가공무원 예규의 변경 확인(전체 이행 아님), official_announcement는 공식 개정 시행 발표(조문 미대조), unknown은 해당 단계 증거 미확보, related_inspection_only는 해당 권고와 관련된 조사만 확인(권고 이행 증거 아님), referral_announced는 수사 의뢰 발표(유죄·효과 아님)를 뜻한다. unknown을 실패로 코딩하지 않는다. 결과값과 재발을 알 수 없으므로 이행률·성공률을 계산하지 않는다.
 
 출처 ID는 [등록부](../evidence/sources.csv) 참조. 재계산은 `python3 scripts/analyze_recommendation_cohort.py`. 직접 자료 대조 및 AI 지원 탐색 분석이며 독립 검토 전.
+
+2026-11-29 보완: national_and_local_rule_confirmed는 국가 예규와 하나 이상의 실제 지방 조례가 확인된 상태이며 전국 이행 또는 시민 결과를 뜻하지 않는다.

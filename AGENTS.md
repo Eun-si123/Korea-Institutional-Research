@@ -11,3 +11,5 @@
 - Each research iteration: question → search → independent verification → counterevidence → record → validation → limitations → next bounded task.
 
 - For recurring problems, map testable causal links, seek counterexamples, compare status quo and alternative interventions, define measurable outcomes and potential harms before evaluation, and track follow-up evidence. Do not claim that research alone has changed society.
+
+- Concurrent research branches must not allocate sequential IDs from a shared maximum. For new source/observation/case IDs use a unique branch or batch namespace (e.g. S-PR1-001, O-PR1-001); use an independent unique namespace before a PR number exists. Preserve legacy IDs. Check overlapping branch additions and remap all incoming references with a documented mapping if needed.

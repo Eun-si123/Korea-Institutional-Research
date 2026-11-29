@@ -143,3 +143,7 @@ S141,고용노동부-농림축산식품부-해양수산부 농어업인 고용�
 S142,고용노동통계포털 통계DB 주제별 분류,https://laborstat.moel.go.kr/hmp/tblInfo/TblInfoList.do?menuId=0010001100101&leftMenuId=0010001100101,P,reviewed,2026-11-28 통계DB 주제 분류 화면 직접 확인(산업재해 등 주제 메뉴 존재와 국가승인통계 안내); 개별 통계표 개봉·수치·정의 미검토(인터랙티브 검색 필요)
 S143,고용노동부 중대재해 알림e 잠정통계 조회 화면,https://labor.moel.go.kr/sasttc/sasttc/prv_sttc_detail.do,P,reviewed,"2026-11-28 조회 화면 직접 확인; 매분기 조사대상 사망사고 집계 안내와 2022~2026년 연도·분기 옵션 존재; 수치 미추출, 업종 분류·집계 정의 미검토"
 S144,농어업인 고용보험 사각지대 관계부처 합동 보도자료 첨부 PDF,https://www.moel.go.kr/common/downloadFile.do?file_seq=20231203063&bbs_seq=16007&bbs_id=12&file_ext=pdf,P,candidate,2026-11-28 S141 보도자료 화면에서 첨부 링크 직접 확인; 파일 본문 미열람이라 candidate; 다음 세션에 본문 열람 필요
+S-PR1-001,농촌진흥청 국립농업과학원 농업안전보건 중앙DB센터: 연도별 농작업 사망재해,https://farmer.rda.go.kr/newfds/menu3/related_6_1_001.do,P,reviewed,"2026-11-29 공식 HTML 통계표 2015~2024 직접 확인; 농업인안전보험 자료 분석, 가입자·사망재해자·사망만인율; 원시자료 미검토"
+S-PR1-002,농림축산식품부 농림분야 안전관리 종합대책 발표,https://www.mafra.go.kr/home/5109/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaG9tZSUyRjc5MiUyRjU3ODA4OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D,P,reviewed,2026-06-05; 2026-11-29 공식 본문 서두 및 농기계 안전 부분 확인; 계획과 이행 구분; S-PR1-001과 동일 보험 원자료 가능
+S-PR1-003,증평군 지방공무원 복무 조례 제1211호,https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2036889,P,reviewed,2025-05-09 시행; 2026-11-29 국가법령정보센터 Playwright 본문과 제11조 제10항 확인; 개별 지급 및 전국 적용 미확인
+S-PR1-004,증평군 지방공무원 복무 조례 일부개정조례안 제1895호,https://council.jp.go.kr/CLRecords/Files/FileAppendix/a6/A004506.pdf,P,reviewed,2025-04-04 제출; 2026-11-29 PDF 텍스트 주요내용 및 붙임1의 예규 제305호 설명 확인; 화면 대조 시간초과; 의결·공포는 별도 조례 S-PR1-003 확인

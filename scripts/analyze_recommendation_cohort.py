@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ["decision_id","post_id","posted_at","decided_at","subject","target","recommendation_source","followup_sources","rule_evidence","execution_evidence","outcome_evidence","limitations"]
 EXPECTED = {"2024-483": "77815", "2024-499": "78713", "2024-482": "78939"}
 STATES = {
-    "rule_evidence": {"national_rule_confirmed", "official_announcement", "unknown"},
+    "rule_evidence": {"national_rule_confirmed", "national_and_local_rule_confirmed", "official_announcement", "unknown"},
     "execution_evidence": {"related_inspection_only", "referral_announced", "unknown"},
     "outcome_evidence": {"unknown"},
 }
