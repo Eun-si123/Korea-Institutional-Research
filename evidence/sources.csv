@@ -80,5 +80,9 @@ S078,"양창용 (2016), 제주어의 연구 현황과 과제",https://www.kci.go
 S079,"문숙영 (2024), 제주어, 방언이 아니라 언어라는 주장과 관련한 몇 문제",https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003157325,R,reviewed,"방언학 40, 295–332; 2026-11-28 KCI 초록 및 서지 확인; 전문 미검토"
 S080,"장정민·배영환 (2025), 제주 지역민의 방언 태도와 제주 방언 활성화 방안 연구",https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003261326,R,reviewed,"영주어문 61, 65–91; DOI 10.30774/yjll.2025.10.61.65; 2026-11-28 초록 및 서지 확인; 표본·전문 미검토"
 S081,"문화체육관광부, 2025년 문화·여가 활동 실태조사 결과 정책브리핑",https://www.korea.kr/news/policyNewsView.do?newsId=148957350,P,reviewed,2026-11-28 정책브리핑 공식 요약 확인; 조사별 원자료와 표본 상세 미검토; 원문 재배포하지 않음
-S082,국가데이터처 2025년 사회조사 결과,https://mods.go.kr/board.es?act=view&bid=219&list_no=439196&mid=a10301060100,P,reviewed,2025-11-11; 2026-11-28 Playwright 공식 본문 확인; 첨부 상세 정의 및 가중치 미검토
+S082,국가데이터처 2025년 사회조사 결과,https://mods.go.kr/board.es?act=view&bid=219&list_no=439196&mid=a10301060100,P,candidate,2025-11-11; 2026-11-28 Playwright 공식 본문 확인(이전 세션); 2026-12-01 웹 도구 불가로 직접 재확인 불가; 후보 출처로 하향; 종속 관측 O231-O238 삭제
 S083,KISTEP 2024년도 연구개발활동조사보고서,https://www.kistep.re.kr/reportDetail.es?mid=a10305040000&rpt_no=RES0220260021&rpt_tp=831-001,P,reviewed,2026-01-29; 2026-11-28 공식 발간 페이지 및 국문 보고서 표5·6·9 화면 대조; 원자료 미검토
+S101,2024년 산업재해 현황 부가통계 재해조사 대상 사망사고 발생 현황 잠정결과 발표,https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=17595,P,reviewed,2025-03-11 고용노동부 발표 페이지; 2026-12-01 제목 등록일 첨부파일 제목 확인; 본문 수치는 미직접 확인
+S102,작년 재해사고 사망자 589명 1.5퍼센트 감소 건설 불경기에 사고 줄어,https://www.news1.kr/economy/employment-labor/5715295,S,reviewed,2025-03-11 뉴스1 보도; 2026-12-01 본문 확인; 고용노동부 잠정통계 인용 보도
+S103,KOSIS 국내통계 주제별 통계 산업재해현황,https://kosis.kr/statisticsList/statisticsListIndex.do?publicationYN=Y&statId=1977011&outLink=Y,P,reviewed,2026-12-01 통계 목록 및 하위 항목 사망재해 현황 확인; 수치 미채택
+S104,Korea Workers Compensation Welfare Service What is WCI,https://www.comwel.or.kr/eng/comp/kind/wwci.jsp,P,reviewed,2026-12-01 개요 및 메뉴 확인; 적용 범위 상세 본문 미확보

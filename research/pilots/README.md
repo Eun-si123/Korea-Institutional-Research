@@ -25,3 +25,6 @@
 
 - [문화·여가와 사회적 관계](leisure-social-life.md)
 - [과학기술 연구개발](science-research-investment.md)
+
+## 2026-11-28 추가 (이 세션)
+- [산업재해 및 직업안전](industrial-safety.md) — 계획: 산재사망자 추이, 업종별 분포, 산재보험 적용 범위와 공백, 중대재해처벌법 효과에 관한 반증·성과 사례 포함.
