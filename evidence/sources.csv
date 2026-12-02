@@ -82,3 +82,17 @@ S080,"장정민·배영환 (2025), 제주 지역민의 방언 태도와 제주 �
 S081,"문화체육관광부, 2025년 문화·여가 활동 실태조사 결과 정책브리핑",https://www.korea.kr/news/policyNewsView.do?newsId=148957350,P,reviewed,2026-11-28 정책브리핑 공식 요약 확인; 조사별 원자료와 표본 상세 미검토; 원문 재배포하지 않음
 S082,국가데이터처 2025년 사회조사 결과,https://mods.go.kr/board.es?act=view&bid=219&list_no=439196&mid=a10301060100,P,reviewed,2025-11-11; 2026-11-28 Playwright 공식 본문 확인; 첨부 상세 정의 및 가중치 미검토
 S083,KISTEP 2024년도 연구개발활동조사보고서,https://www.kistep.re.kr/reportDetail.es?mid=a10305040000&rpt_no=RES0220260021&rpt_tp=831-001,P,reviewed,2026-01-29; 2026-11-28 공식 발간 페이지 및 국문 보고서 표5·6·9 화면 대조; 원자료 미검토
+"S084","교육부 중등학교 내신평가 대응 방안 발표","https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107814&lev=0&m=020402&opType=N&s=moe","P","reviewed","2026-11-24; 2026-12-02 게시 페이지 확인; HWPX 첨부 전문 미검토"
+"S085","교육부 스마트기기 활용 부정행위 대응 카드뉴스","https://www.moe.go.kr/boardCnts/view.do?boardID=340&boardSeq=107901&lev=0&m=0301&opType=N&page=1&s=moe","P","reviewed","2026-11-27; 2026-12-02 본문 4개 항목 확인; 권고와 실제 시행 구분"
+"S086","전북 교원 감독 부담 설문 보도","https://www.yna.co.kr/view/AKR20261202096200055","S","candidate","2026-12-02; 검색 요약 확인; 본문 재접근 실패; 원설문과 모집 방법 확인 필요"
+"S087","수능 응시 제한 개정안 교육위 의결 보도","https://www.busan.com/view/busan/view.php?code=2026120213362198129","S","reviewed","2026-12-02; 기사 제목 및 주요 내용 확인; 의안 원문과 이후 입법 상태 미확인"
+"S088","TEQSA Assessment reform for the age of artificial intelligence","https://www.teqsa.gov.au/guides-resources/resources/corporate-publications/assessment-reform-age-artificial-intelligence","P","reviewed","2023-11-23; 2026-12-02 공식 소개 본문 확인; 첨부 PDF 전문 미검토; 호주 고등교육"
+"S089","University of Sydney two-lane assessment FAQ","https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/","P","reviewed","2026-12-02 FAQ 본문 확인; 시행 결과 및 한국 중등교육 전이 효과 미검증"
+"S090","수험생 커뮤니티 민원 양식 공유","https://orbi.kr/00080156658","L","reviewed","2026-11-15; 2026-12-02 Playwright 게시글 직접 열람; 의견 사례이며 실제 접수나 대표성 불명"
+"S091","수험생 커뮤니티 감독 체계 비판","https://orbi.kr/00080156495","L","reviewed","2026-11-15; 2026-12-02 Playwright 본문 열람; 과거 정책에 대한 작성자 해석 미검증"
+"S092","서술형 평가 전환 관련 커뮤니티 논의","https://orbi.kr/00078651051","L","reviewed","2026-06-15; 2026-12-02 Playwright 본문 및 댓글 직접 열람; 기사 원문 별도 검증 필요"
+"S093","청원24 고등학교 수행평가 제도 개선","https://www.cheongwon.go.kr/portal/petition/open/viewdetail/PRI01d89867c0904d2b93b2ed0f37d8cb11?pageIndex=44","P","reviewed","2025-12-18 답변; 2026-12-02 이전 대화 Playwright 공개청원 및 처리결과 직접 열람; 실제 후속 이행 미확인"
+"S094","교육부 대책 후 장비 지원 관련 정책브리핑","https://www.korea.kr/news/policyNewsView.do?newsId=148976782&pWise=main&pWiseMain=R2","P","candidate","2026-11-30; 검색 요약에서 공동 활용 및 대여 지원 계획 확인; 본문과 집행 확인 필요"
+"S095","초중등교육법","https://www.law.go.kr/법령/초·중등교육법","P","candidate","제6조·제18조·제32조 및 시행일 기준 원문 대조 필요"
+"S096","수능 부정행위 대국민 담화","https://m.korea.kr/briefing/policyBriefingView.do?newsId=156789631","P","candidate","2026-11-17; 공식 브리핑 검색 요약 확인; 전문 및 별첨 재검토 필요"
+"S097","교육부 11월 26일 설명자료 후보","https://www.korea.kr/docViewer/result/2026.11/26/e33783abc510b461477b20b439bdf607/e33783abc510b461477b20b439bdf607.view.xhtml","P","candidate","이전 AI 조사에서 제시된 링크; 원문 재확인 전 인용 금지"

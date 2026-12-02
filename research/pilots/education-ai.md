@@ -22,3 +22,6 @@
 [학생 성취와 성인 역량](../../international/education-and-adult-skills.md)에서 PISA 2025 및 PIAAC 2023의 국가 평균을 비교한다. 입시나 AI 평가의 인과효과는 확인되지 않았다.
 
 [사교육의 효과와 지속 요인 문헌 비교](../literature/private-tutoring.md) 및 [역사적 교육문화 연구](../history/education-long-run.md): 교육 효과·격차·문화의 경쟁 설명을 보강한다.
+
+## 2026-12-02 AI 부정행위 대응 사례
+[내신·수능 부정행위 대응과 평가체제 적응](education-ai-2026-exam-integrity.md): 정책 연표, 커뮤니티 의견, 해외 대안, 반론 및 사후 추적 설계. 예비 자료이며 독립 검토 전이다.
