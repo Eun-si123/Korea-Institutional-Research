@@ -25,3 +25,6 @@
 
 - [문화·여가와 사회적 관계](leisure-social-life.md)
 - [과학기술 연구개발](science-research-investment.md)
+
+## 2026-11-28 HLT 최초 파일럿
+- [정신건강·자살예방](mental-health.md) — 경계가 분명한 질문 등록. 이번 세션에서 원문 열람 실패, 자료·수치 미확보.
