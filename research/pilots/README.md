@@ -25,3 +25,6 @@
 
 - [문화·여가와 사회적 관계](leisure-social-life.md)
 - [과학기술 연구개발](science-research-investment.md)
+
+## 추가 파일럿 (2026-12-07)
+- [자살 사망률 추세와 자살예방 기본계획·감사 사후조치](health-suicide-prevention.md) — HLT 분야 첫 파일럿. 연령표준화 비교와 감사원 원보고서 확보가 남아 있다.
