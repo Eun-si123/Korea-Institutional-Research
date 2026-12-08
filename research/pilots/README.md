@@ -25,3 +25,5 @@
 
 - [문화·여가와 사회적 관계](leisure-social-life.md)
 - [과학기술 연구개발](science-research-investment.md)
+
+- [자살예방 제도와 공식 사망통계](mental-health-suicide-prevention.md) — HLT 분야 첫 전용 파일럿. 법이 정한 계획·평가·실태조사 체계, 제5차 기본계획과 청소년 대책의 목표치, 2025년 사망원인통계와의 대응.
